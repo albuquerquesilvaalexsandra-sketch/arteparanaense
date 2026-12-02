@@ -5,9 +5,9 @@
     --cor-secundaria: #e9a8ce;
     --cor-hover: #dda8cd;
     --cor-superfice: #eebfe0;
-    --cor-card: #eb85e6;
+    --cor-card: #fdb6fa;
     --cor-legenda: #8b4c81;
-    --cor-clara: #963088;
+    --cor-clara: #fd93ef;
     --cor-rodape: #f8edf6;
 }
 
@@ -31,7 +31,7 @@ main {
 }
 
 section {
-    background-color: rgb(238, 10, 189);
+    background-color: rgb(230, 210, 225);
     margin: 20px 0;
     padding: 20px;
 }
@@ -90,7 +90,7 @@ button {
 }
 
 button:hover {
-    background-color: #9b4d83;
+    background-color: #ddc9d7;
 }
 
 .curtir {
