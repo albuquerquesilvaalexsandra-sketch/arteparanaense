@@ -5,14 +5,14 @@
     --cor-secundaria: #e9a8ce;
     --cor-hover: #dda8cd;
     --cor-superfice: #eebfe0;
-    --cor-card: #fdb6fa;
+    --cor-card: #ee7be8;
     --cor-legenda: #8b4c81;
-    --cor-clara: #fd93ef;
+    --cor-clara: #ecddeb;
     --cor-rodape: #f8edf6;
 }
 
 body {
-    background-color: #ff79cc;
+    background-color: #e6a8ce;
     color: #fcf4f4;
     font-family: Arial, sans-serif;
     padding: 30px;
@@ -20,7 +20,7 @@ body {
 
 header {
     background-color: #6b2d5c;
-    color: rgb(248, 123, 221);
+    color: rgb(241, 240, 241);
     text-align: center;
     padding: 30px;
 }
